@@ -135,13 +135,12 @@ def go():
                         i[2] = "Yes"
                         i[3] = ""
                         print("Laptop", tag, "returned.")
-
-            elif x == 5:
-                print("Camera avaiable:", count_available(c))
-                print("Laptops available:", count_available(l))
-                
             else:
                 print("Invalid item type.")
+
+        elif x == 5: 
+            print("Cameras available:", count_available(c)) 
+            print("Laptops available:", count_available(l))
 
         else:
             print("Invalid choice.")
