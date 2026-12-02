@@ -139,6 +139,7 @@ def go():
             elif x == 5:
                 print("Camera avaiable:", count_available(c))
                 print("Laptops available:", count_available(l))
+                
             else:
                 print("Invalid item type.")
 
